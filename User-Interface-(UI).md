@@ -29,3 +29,21 @@
 * Click **Level Select** to bring up the level select screen
 * Click **Main Menu** to return to the main menu
 
+***
+
+## Health Level
+
+![Screenshot 2024-08-05 163427](https://github.com/user-attachments/assets/45971b22-22fc-41d4-a40b-18fec856403c)
+
+* When the player is at full health it will display 3 full hearts
+* If they get hit once they will lose half a heart
+
+***
+
+## Emerald Counter
+
+![Screenshot 2024-08-05 163432](https://github.com/user-attachments/assets/1645a52d-7528-4a2a-93eb-5e0a6a7fc088)
+
+* When the player collects Emeralds the Emerald Counter goes up
+* Every level has a certain amount of Emeralds
+
