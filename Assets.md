@@ -13,5 +13,10 @@ Tilemaps are a powerful feature in Unity. They allow you to be as creative as yo
 
 ## Sprites 
 
-* Most of the Sprites I used were from a website called https://itch.io
+* I paid for a Udemy course as i couldn't find enough quality assets for free online.
+   These Assets are strictly Sprite Sheets and had no function apart from visual.
+   All functionality came from In-Game scripts that i created in Unity/VSCode
+   https://www.udemy.com/course/unityplatformer/?couponCode=SKILLS4SALEA
+* Most of the other Sprites I used were from a website called https://itch.io
 * Also found some in the description of some YouTube videos and Reddit 
+
