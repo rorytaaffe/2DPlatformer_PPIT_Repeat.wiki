@@ -17,4 +17,4 @@ Tilemaps are a powerful feature in Unity. They allow you to be as creative as yo
    These Assets are strictly Sprite Sheets and had no function apart from visual.
    All functionality came from In-Game scripts that i created in Unity/VSCode
    https://www.udemy.com/course/unityplatformer/?couponCode=SKILLS4SALEA
-* Most of the other Sprites I used were from a website called https://itch.io
+* All of the other Sprites I used were from a website called https://itch.io
